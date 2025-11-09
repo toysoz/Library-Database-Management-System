@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneVTYS", "KutuphaneVTYS\KutuphaneVTYS.csproj", "{DDDEF99F-2088-4538-82C4-512D4703BC16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDDEF99F-2088-4538-82C4-512D4703BC16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDDEF99F-2088-4538-82C4-512D4703BC16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDDEF99F-2088-4538-82C4-512D4703BC16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDDEF99F-2088-4538-82C4-512D4703BC16}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
